@@ -1,0 +1,8 @@
+# Local diagnostics and preferences
+*.csv
+language.txt
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
