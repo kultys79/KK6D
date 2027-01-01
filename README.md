@@ -2,7 +2,7 @@
 
 [English build manual (PDF)](Documentation/KK6D_V1_Manual_EN.pdf) · [Polska instrukcja (PDF)](Documentation/KK6D_V1_Instrukcja_PL.pdf) · [Licencja / License](LICENSE.txt)
 
-![Working KK6D V1 prototype](Documentation/KK6D_prototype.jpg)
+![KK6D V1.0 – retouched prototype photograph](Documentation/KK6D_cover.png)
 
 KK6D is a 3D-printable magnetic controller for navigating 3D models. V1.0 is a working DIY prototype tested with Autodesk Fusion on Windows.
 
