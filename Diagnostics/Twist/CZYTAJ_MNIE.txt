@@ -1,0 +1,19 @@
+KK6D — DIAGNOSTYKA SKRĘTU / TWIST RECORDING
+
+Zamknij Live i inne programy zajmujące port COM, uruchom START.cmd
+i wybierz właściwy port Pico. Patrząc z góry, wykonaj dwa kroki:
+1. Skręt zgodnie ze wskazówkami zegara.
+2. Skręt przeciwnie do wskazówek zegara.
+W każdym kroku: przeczytaj opis, puść pokrętło, START zapisu, chwila
+bez ruchu, powolny skręt, wróć do środka, powtórz, puść pokrętło,
+chwila bez ruchu, STOP. Drugą ręką przytrzymaj podstawę.
+Nie forsuj ruchu, nie naciskaj ani nie unoś pokrętła.
+Zapisz CSV po obu krokach. Surowe pomiary pola nie mierzą kąta skrętu.
+Narzędzie nie zmienia firmware ani profilu i nie tworzy nowej kalibracji.
+
+EN: Close Live and other serial applications; run START.cmd and select
+Pico's COM port. UI is in Polish. Record clockwise and counterclockwise
+twists, viewed from above. For each step: START, wait at rest, twist
+slowly twice returning to centre each time, release, wait, STOP.
+Hold the base with the other hand. Do not force motion, push or lift.
+Save CSV. Readings are raw field values, not angles. No profile is generated.

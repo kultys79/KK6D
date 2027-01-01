@@ -1,0 +1,13 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "addin",
+  "id": "705159eb-e2ad-4845-b2dd-a7823cdcf631",
+  "author": "Manipulator 3D DIY",
+  "description": {
+    "": "KK6D: kamera, diagnostyka transmisji i przycisk HOME."
+  },
+  "version": "0.1.2",
+  "runOnStartup": false,
+  "supportedOS": "windows",
+  "editEnabled": true
+}

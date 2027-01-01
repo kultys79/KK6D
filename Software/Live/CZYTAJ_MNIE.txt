@@ -1,0 +1,8 @@
+KK6D Live (Windows, PowerShell 5.1)
+Uruchom START.cmd, wybierz port COM Pico, połącz i wyzeruj przy zwolnionym
+pokrętle. Włącz funkcje przycisków i wysyłanie do Fusion 360.
+Szczegóły: ../../Documentation/KK6D_V1_Instrukcja_PL.pdf.
+
+English: Run START.cmd, select Pico's COM port, connect and click Zero
+with the knob released. Enable button functions and Send to Fusion 360.
+See ../../Documentation/KK6D_V1_Manual_EN.pdf.

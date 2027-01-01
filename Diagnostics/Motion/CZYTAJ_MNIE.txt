@@ -1,0 +1,20 @@
+KK6D — DIAGNOSTYKA RUCHÓW / MOTION RECORDING
+
+Zamknij Live i inne programy zajmujące port COM, uruchom START.cmd
+i wybierz właściwy port Pico. Przyciski powinny być od strony operatora.
+W każdym z ośmiu kroków wykonaj opisany ruch dwukrotnie:
+1. Przeczytaj opis i puść pokrętło.
+2. START zapisu, odczekaj 1–2 sekundy.
+3. Powoli wykonaj opisany ruch i wróć do środka. Powtórz.
+4. Puść pokrętło, odczekaj, kliknij STOP zapisu.
+Nie forsuj ruchu. Nie wykonuj celowego zoomu ani skręcania.
+Po ośmiu krokach zapisz CSV. W razie błędu powtórz wskazany krok.
+Dane to surowe pomiary pola, nie milimetry ani stopnie.
+Narzędzie nie zmienia firmware ani profilu i nie tworzy nowej kalibracji.
+
+EN: Close Live and other serial applications; run START.cmd and select
+the Pico COM port. UI is in Polish. For each of the eight directed
+movements, press START, wait 1–2 seconds, perform the indicated motion
+twice, returning to centre each time, wait at rest and press STOP.
+Do not intentionally zoom or twist. Save CSV after the eight steps.
+The output is raw field data, not mm or degrees. No profile is generated.

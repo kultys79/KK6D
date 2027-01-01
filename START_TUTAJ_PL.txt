@@ -1,0 +1,38 @@
+KK6D V1.0 — manipulator 3D DIY
+==============================
+6 osi ruchu, 3 przyciski, Raspberry Pi Pico 2.
+
+Zacznij od Documentation/KK6D_V1_Instrukcja_PL.pdf.
+Instrukcja zawiera listę części, ustawienia druku, zdjęcia montażowe,
+schematy połączeń, polaryzację magnesów i uruchomienie oprogramowania.
+English manual: Documentation/KK6D_V1_Manual_EN.pdf.
+
+ZAWARTOŚĆ
+STL — komplet modeli do druku; x3 oznacza 3 sztuki.
+3MF — modele P11 i P12 do druku dwukolorowego.
+Software — firmware Pico 2, KK6D Live (EN/PL) i dodatek Autodesk Fusion.
+Documentation — instrukcje w obu językach, schematy i pliki draw.io.
+Diagnostics — opcjonalny zapis surowych pomiarów do CSV; narzędzia
+nie generują automatycznie profilu kalibracji.
+
+DRUK I MONTAŻ
+Drukuj w orientacji dostarczonych modeli. P01 i P12 tworzą wspólną
+ramkę portu USB. Białe napisy wczytaj jako części razem z pokrywą
+lub użyj modeli 3MF. P14 jest opcjonalny: zdejmij, jeśli ogranicza ruch.
+Pełna próba wydruku podzielonej ramki USB pozostaje do wykonania.
+
+URUCHOMIENIE
+1. Wgraj CircuitPython dla Pico 2 i biblioteki Adafruit zgodnie z PDF.
+2. Skopiuj Software/Pico/code.py na CIRCUITPY.
+3. Uruchom Software/Live/START.cmd w Windows, wybierz port COM Pico,
+   połącz i wyzeruj przy zwolnionym pokrętle.
+4. Uruchom dodatek Fusion z Software/Fusion, włącz wysyłanie do Fusion
+   i funkcje przycisków w Live.
+F1 = wyzerowanie czujników, HOME = widok izometryczny / dopasowanie,
+F2 = blokada obrotów. RZ i TZ można wyłączyć niezależnie.
+
+KALIBRACJA
+Dołączony profil jest przeznaczony dla układu czujników i magnesów
+opisanego w instrukcji. Sprawdź każdy ruch i znak odczytów.
+Różnice mechaniczne i magnetyczne mogą wymagać nowego profilu.
+Funkcja Zero kompensuje pozycję spoczynkową, nie uczy wszystkich osi.

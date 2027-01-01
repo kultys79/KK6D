@@ -1,0 +1,47 @@
+KK6D Project License — Version 1.0
+Copyright (c) 2027 KK6D project author
+
+1. Scope
+This license applies to the original KK6D project materials made available
+by the rights holder: software, printable models, design materials,
+documentation and images. Third-party components remain subject to their
+own applicable terms. This license grants only rights held by the licensor.
+
+2. Permissions
+You may download, copy, print, assemble, use and modify the project for
+your own personal or professional purposes, including paid work performed
+with a device you build. You may redistribute the original or modified
+project materials and give away devices or printed parts without charge,
+provided that you preserve this license and attribution, identify material
+changes and make the distributed project materials available under these
+same terms. You need not publish modifications that you keep private.
+
+3. Sales
+No permission is granted to sell, license for payment, or otherwise
+commercially distribute KK6D project files, printed parts, kits or
+finished KK6D devices, including modified versions, without prior written
+permission from the rights holder. This restriction does not prohibit
+professional use of a self-built device for unrelated paid work.
+
+4. Attribution
+Retain this copyright notice, identify the project as KK6D, and do not
+imply that a modified version is endorsed by the original author.
+
+5. Warranty
+The project is provided as is, without warranties of any kind, to the
+extent permitted by applicable law. You are responsible for assessing
+suitability, assembly, safety and use. To the extent permitted by law,
+the licensor is not liable for damage arising from use of the project.
+
+6. Other rights
+Nothing in this license limits rights that cannot be restricted under
+applicable law. Third-party rights and licenses are unaffected.
+
+POLSKIE OBJAŚNIENIE (informacyjne)
+Możesz budować, używać prywatnie i zawodowo, modyfikować oraz bezpłatnie
+udostępniać projekt i urządzenia, zachowując autorstwo KK6D, oznaczając
+zmiany i stosując te same warunki do udostępnianych materiałów.
+Nie musisz publikować zmian na własny użytek. Sprzedaż plików, wydruków,
+zestawów lub urządzeń KK6D (także zmodyfikowanych) wymaga uprzedniej
+pisemnej zgody uprawnionego autora. Odpłatna praca z własnoręcznie
+zbudowanym KK6D jest dozwolona. Obowiązuje angielski tekst licencji.
