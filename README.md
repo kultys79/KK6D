@@ -1,6 +1,7 @@
 # KK6D V1.0 — DIY six-axis 3D controller
 
 [English build manual (PDF)](Documentation/KK6D_V1_Manual_EN.pdf) · [Polska instrukcja (PDF)](Documentation/KK6D_V1_Instrukcja_PL.pdf) · [Licencja / License](LICENSE.txt)
+[Printables – 3D models](https://www.printables.com/model/1996150-kk6d-v10-diy-magnetic-6-dof-3d-mouse-for-cad) · [Pinterest – Project gallery](https://www.pinterest.com/kultys79/)
 
 ![KK6D V1.0 – retouched prototype photograph](Documentation/KK6D_cover.png)
 
